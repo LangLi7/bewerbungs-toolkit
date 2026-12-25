@@ -1,0 +1,42 @@
+{
+  "_kommentar": "Fiktives Beispiel für ein Anschreiben. Für eine echte Bewerbung als data/anschreiben.json kopieren und vollständig neu schreiben. Regeln: docs/SCHREIBSTIL.md.",
+  "_schema": {
+    "reihenfolge": "Einleitung(you) -> Hauptteil A(me) -> Hauptteil B(we) -> Schluss(schluss)",
+    "absaetze": "4 Absätze, maximal eine A4-Seite",
+    "regel": "you=Firma/Motivation, me=belegte Skills, we=Mehrwert+Ziele, schluss=Gespräch. Keine Standardfloskel.",
+    "paragraph_block": {
+      "you": "Absatz 1",
+      "me": "Absatz 2",
+      "we": "Absatz 3",
+      "schluss": "Absatz 4"
+    },
+    "bold_keywords": {
+      "you": [
+        "Beispielfirma AG",
+        "Beispielbranche",
+        "IT-Lösungen"
+      ],
+      "me": [
+        "Beispielberuf",
+        "Python",
+        "SQL",
+        "Dokumentation"
+      ],
+      "we": [
+        "Praktikum",
+        "Berufserfahrung",
+        "Team"
+      ],
+      "schluss": [
+        "persönlichen Gespräch"
+      ]
+    }
+  },
+  "brieftyp": "Initiativbewerbung (fiktives Beispiel, Deutsch/Schweiz)",
+  "bausteine": {
+    "you": "Die Beispielfirma AG entwickelt nachvollziehbare IT-Lösungen für ihre Kundinnen und Kunden und sucht den direkten Austausch mit jungen Menschen, die einen Einstieg in die Beispielbranche suchen. Genau dort möchte ich mein technisches Verständnis einsetzen und in einem Praktikum Berufserfahrung sammeln.",
+    "me": "In meiner Ausbildung als Beispielberuf habe ich gelernt, Aufgaben strukturiert zu bearbeiten und Ergebnisse verständlich zu dokumentieren. Im eigenen Projekt habe ich mit Python und SQL eine kleine Anwendung gebaut und die Datenbank selbst entworfen. Die Dokumentation zu diesem Projekt ist auf meinem Profil einsehbar.",
+    "we": "Für das Team bringe ich eine praktische Perspektive und die Bereitschaft mit, mich schnell in neue Werkzeuge einzuarbeiten. Das Praktikum nutze ich, um Berufserfahrung zu vertiefen und meine nächsten Ausbildungsschritte gezielt zu planen. Ich arbeite gerne im Team und stelle Fragen, wenn ich etwas noch nicht kann.",
+    "schluss": "Gerne stelle ich Ihnen meine Motivation und meine bisherigen Projekte in einem persönlichen Gespräch vor. Ich freue mich auf Ihre Rückmeldung."
+  }
+}

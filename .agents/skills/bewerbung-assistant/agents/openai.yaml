@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bewerbungs-Assistent"
+  short_description: "Individuelle Bewerbungen, Anschreiben und Lebensläufe für die Schweiz"
+  default_prompt: "Hilf mir, ein individuelles Anschreiben für diese Stelle zu schreiben."

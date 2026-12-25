@@ -1,0 +1,33 @@
+{
+  "_kommentar": "Fiktives Beispiel für ein Stelleninserat. Für eine echte Bewerbung als data/stelle.json kopieren und anpassen.",
+  "_region": {
+    "land": "Schweiz (CH)",
+    "sprache": "de-CH",
+    "formalia": {
+      "foto": "gern gesehen",
+      "datum_links": true,
+      "schlusformel": "Freundliche Grüsse",
+      "beilagen": true,
+      "bescheidenheit": true
+    }
+  },
+  "stelle": {
+    "bewerben": "Praktikum",
+    "beruf": "IT / Informatik (80 %)",
+    "firma_name": "Beispielfirma AG",
+    "firma_adresse": "Beispielstrasse 1",
+    "firma_plz_ort": "5000 Musterhausen",
+    "anrede": "Sehr geehrte Damen und Herren",
+    "ansprechperson": "Frau Beispiel, HR",
+    "pensum": "80 %",
+    "dauer": "6–12 Monate",
+    "kontakt_email": "hr@example.ch",
+    "inserat_url": "https://example.ch/jobs",
+    "bemerkung": "Fiktives Beispiel. Durch die Angaben der Zielstelle ersetzen."
+  },
+  "anhang": [
+    "Bewerbungsschreiben",
+    "Lebenslauf",
+    "Zeugnisse"
+  ]
+}

@@ -1,0 +1,11 @@
+.rav_entries_server.pid
+.env
+rav_entries.json
+rav_console_script.js
+rav_console_anleitung.md
+rav_server_ctl.mjs
+email_entwuerfe/
+email-vorlage.md
+docker-compose.yml
+Dockerfile
+.dockerignore

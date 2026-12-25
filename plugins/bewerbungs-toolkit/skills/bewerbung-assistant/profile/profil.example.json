@@ -1,0 +1,60 @@
+{
+  "_kommentar": "Fiktives Beispielprofil mit Platzhaltern. Für eine echte Bewerbung die Datei kopieren, alle Werte durch die eigenen belegten Angaben ersetzen und niemals in ein öffentliches Repository legen.",
+  "person": {
+    "vorname": "Max",
+    "nachname": "Muster",
+    "adresse": "Musterstrasse 1",
+    "plz_ort": "5000 Aarau",
+    "email": "max.muster@example.ch",
+    "telefon": "+41 00 000 00 00",
+    "geburtsdatum": "01.01.2000",
+    "nationalitaet": "Schweiz",
+    "aufenthaltsstatus": "Schweizer Staatsangehörigkeit",
+    "github": "https://github.com/example"
+  },
+  "sprachen": {
+    "Deutsch": 8,
+    "Englisch": 7,
+    "Französisch": 4
+  },
+  "skills_technik": {
+    "Python": 7,
+    "Linux / Bash Scripting": 6,
+    "SQL / Datenbanken": 6,
+    "Automatisierung": 5
+  },
+  "skills_edv": {
+    "Microsoft Office": 7,
+    "ERP-System": 5
+  },
+  "berufserfahrung": [
+    {
+      "zeitraum": "2022 – 2025",
+      "titel": "Ausbildung als Beispielberuf EFZ",
+      "firma": "Beispielfirma AG, Aarau",
+      "punkte": [
+        "Mitarbeit in Projekten der Beispielbranche",
+        "Selbstständige Umsetzung einer definierten Teilaufgabe",
+        "Dokumentation der Ergebnisse im Team"
+      ]
+    }
+  ],
+  "ausbildung": [
+    {
+      "zeitraum": "2022 – 2025",
+      "institution": "Berufsbildungszentrum Beispiel"
+    },
+    {
+      "zeitraum": "2017 – 2022",
+      "institution": "Bezirksschule Beispiel"
+    }
+  ],
+  "hobbys": "Programmieren, Aufbau eigener IT-Projekte, Datenbanken, Teamarbeit.",
+  "assets": {
+    "full": "full.svg",
+    "quadrat": "quadrat.svg",
+    "logo": "github.svg",
+    "portrait": ""
+  },
+  "zeugnisse": []
+}

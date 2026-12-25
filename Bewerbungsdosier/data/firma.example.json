@@ -1,0 +1,21 @@
+{
+  "_kommentar": "Fiktive Firmenrecherche. Für eine echte Bewerbung als data/firma.json kopieren und mit belegbaren Angaben füllen.",
+  "firma": {
+    "name": "Beispielfirma AG",
+    "branche": "Beispielbranche",
+    "kern": "Fiktives Beispielunternehmen mit Sitz in Musterhausen.",
+    "besonderheit": "Fiktive Besonderheit, die im Anschreiben als konkreter Bezug dient.",
+    "kultur_werte": "Zusammenarbeit, Lernbereitschaft, transparente Kommunikation (fiktives Beispiel).",
+    "projekte_aktuell": "Fiktives Projekt zur Digitalisierung eines internen Prozesses.",
+    "ansprechperson": "Frau Beispiel, HR",
+    "website": "https://example.ch",
+    "quelle": "https://example.ch/ueber-uns (fiktiv)"
+  },
+  "bruecke_persoenlich": {
+    "ansatz": "Fiktiver Anknüpfungspunkt zwischen dem eigenen Profil und der Beispielbranche.",
+    "konkrete_punkte": [
+      "Fiktives Beispiel für eine belegte Kompetenz",
+      "Fiktives Beispiel für ein Projekt"
+    ]
+  }
+}

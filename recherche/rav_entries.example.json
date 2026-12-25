@@ -1,0 +1,24 @@
+[
+  {
+    "company": "Beispielfirma AG",
+    "street": "Beispielstrasse",
+    "houseNumber": "1",
+    "zipCity": "5000 Musterhausen",
+    "contactPerson": "Frau Beispiel",
+    "email": "hr@example.ch",
+    "occupation": "Praktikum IT / Informatik (80 %)",
+    "date": "21.12.2026",
+    "workload": "PARTTIME"
+  },
+  {
+    "company": "Beispielgemeinde",
+    "street": "Rathausplatz",
+    "houseNumber": "2",
+    "zipCity": "5000 Musterhausen",
+    "contactPerson": "Herr Beispiel",
+    "email": "personal@example.ch",
+    "occupation": "Praktikum IT / Informatik (80 %)",
+    "date": "21.12.2026",
+    "workload": "PARTTIME"
+  }
+]

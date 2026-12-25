@@ -1,0 +1,44 @@
+# Secrets
+.env
+.env.*
+!.env.example
+!.env.docker.example
+**/.env
+**/.env.*
+!**/.env.example
+**/node_modules/
+**/dist/
+
+# Generated Typst output
+Bewerbungsdosier/config/variables.typ
+Bewerbungsdosier/main.pdf
+Bewerbungsdosier/pdf/
+Bewerbungsdosier/*.pdf
+
+# Private application data: real data files are ignored, fictitious examples are tracked
+Bewerbungsdosier/data/*
+!Bewerbungsdosier/data/*.example.json
+Bewerbungsdosier/assets/*
+!Bewerbungsdosier/assets/README.md
+!Bewerbungsdosier/assets/full.svg
+!Bewerbungsdosier/assets/quadrat.svg
+!Bewerbungsdosier/assets/github.svg
+Bewerbungsdosier/unterlagen/*
+!Bewerbungsdosier/unterlagen/README.md
+
+# Local RAV data and drafts
+recherche/rav_entries.json
+recherche/.rav_entries_server.pid
+recherche/email_entwuerfe/*
+!recherche/email_entwuerfe/README.md
+
+# Local tool output
+*.log
+.DS_Store
+Thumbs.db
+
+# Flue assistant
+flue-bewerbung-assistant/.env
+flue-bewerbung-assistant/data/
+flue-bewerbung-assistant/node_modules/
+!flue-bewerbung-assistant/.env.example

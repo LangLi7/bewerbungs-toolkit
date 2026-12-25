@@ -1,0 +1,21 @@
+{
+  "_kommentar": "Fiktive Zielfirmenliste. Für die eigene Suche Firmen mit öffentlich zugänglichen Kontaktdaten ergänzen und die Quelle dokumentieren. Kein Massenversand.",
+  "zielfirmen": [
+    {
+      "firma": "Beispielfirma AG",
+      "adresse": "Beispielstrasse 1",
+      "plz_ort": "5000 Aarau",
+      "kanton": "Aargau",
+      "branche": "Beispielbranche",
+      "kontaktperson": "Frau Beispiel",
+      "position": "HR",
+      "email": "hr@example.ch",
+      "telefon": "+41 00 000 00 00",
+      "website": "https://example.ch",
+      "quelle": "Firmenwebsite (Impressum)",
+      "status": "zu_pruefen",
+      "datum": "2026-01-01",
+      "notizen": "Beispiel: offene Stelle prüfen, erst dann individuelle Bewerbung"
+    }
+  ]
+}

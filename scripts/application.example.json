@@ -1,0 +1,15 @@
+{
+  "senderName": "Max Muster",
+  "company": "Beispielfirma AG",
+  "email": "hr@example.ch",
+  "contactPerson": "Frau Beispiel",
+  "street": "Beispielstrasse",
+  "houseNumber": "1",
+  "zipCity": "5000 Aarau",
+  "occupation": "Praktikum IT / Informatik (80 %)",
+  "date": "21.12.2026",
+  "workload": "PARTTIME",
+  "subject": "Initiativbewerbung Praktikum IT (80 %) – Max Muster",
+  "pdf": "Bewerbungsdosier/main.pdf",
+  "body": "Sehr geehrte Frau Beispiel\n\n[Kurzer, individueller Bezug zur Firma und zur Stelle. Kein vollständiges Anschreiben, keine Wiederholung des PDFs.]\n\n[Ein bis zwei belegte Punkte und Hinweis auf das angehängte Dossier.]\n\nFreundliche Grüsse\nMax Muster\n+41 00 000 00 00\nmax.muster@example.ch\nGitHub: github.com/example"
+}

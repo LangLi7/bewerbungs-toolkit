@@ -1,0 +1,44 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bewerbungs-toolkit",
+  "version": "0.2.0",
+  "description": "Erstellt individuelle Bewerbungen für die Schweiz: Anschreiben nach YOU-ME-WE, Lebenslauf nach Typst-Dossier, E-Mail-Entwürfe mit Freigabeprozess und Bewerbungsrecherche.",
+  "keywords": [
+    "bewerbung",
+    "anschreiben",
+    "lebenslauf",
+    "cv",
+    "typst",
+    "schweiz",
+    "rav",
+    "email"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Bewerbungs-Toolkit",
+        "shortDescription": "Individuelle Bewerbungen, Anschreiben und Lebensläufe für die Schweiz",
+        "longDescription": "Ein Skill-Paket für Bewerbungen im Schweizer Kontext: Stilregeln, YOU-ME-WE-Anschreiben, Lebenslauf-Struktur, Firmen- und Stellenrecherche, E-Mail-Entwürfe mit Freigabeprozess und Typst-Dossier-Anleitung. Enthält keine Bewerberdaten; das Profil wird im Chat oder über die Projektdateien bereitgestellt.",
+        "developerName": "Bewerbungs-Toolkit",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "defaultPrompt": [
+          "Hilf mir, ein individuelles Anschreiben für diese Stelle zu schreiben.",
+          "Prüfe meinen Lebenslauf und verbessere ihn nach den Schweizer Bewerbungsregeln.",
+          "Erstelle einen kurzen E-Mail-Entwurf mit schlanker Signatur für meine Bewerbung."
+        ],
+        "brandColor": "#1a3a6b",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  },
+  "author": {
+    "name": "LangLi7",
+    "url": "https://github.com/LangLi7"
+  },
+  "homepage": "https://github.com/LangLi7/bewerbungs-toolkit",
+  "repository": "https://github.com/LangLi7/bewerbungs-toolkit"
+}

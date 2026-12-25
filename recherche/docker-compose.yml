@@ -1,0 +1,37 @@
+name: bewerbungs-toolkit
+
+services:
+  rav-entries:
+    container_name: bewerbungs-toolkit-rav-entries
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: bewerbungs-toolkit-rav-entries:1.0
+    restart: unless-stopped
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 32
+    mem_limit: 64m
+    ports:
+      - "127.0.0.1:8765:8765"
+    environment:
+      RAV_ENTRIES_HOST: 0.0.0.0
+      RAV_ENTRIES_PORT: "8765"
+    volumes:
+      - ./rav_entries.json:/app/rav_entries.json:ro
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:8765/rav_entries.json').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
