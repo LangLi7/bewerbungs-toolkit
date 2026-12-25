@@ -17,7 +17,31 @@ cd bewerbungs-toolkit
 
 Option B: ein ZIP/Archiv des Repositories entpacken und den Ordner öffnen.
 
-Sind Node.js, npm und Typst bereits installiert, genügt danach ein Befehl:
+### Windows: automatisch (Plug and Play)
+
+Auf Windows genügt nach dem Klonen oder Entpacken ein Befehl im Projektordner:
+
+~~~powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1
+~~~
+
+Alternativ `install.cmd` doppelklicken. Der Bootstrap:
+
+1. verwendet vorhandene Node.js- und Typst-Installationen, wenn sie mindestens 20 bzw. 0.14 sind;
+2. lädt sonst portables **Node.js LTS mit npm** von nodejs.org und **Typst** von den
+   GitHub-Releases, prüft die SHA-256-Prüfsummen und legt beides unter
+   `%LOCALAPPDATA%\BewerbungsToolkit\tools` ab (keine Administratorrechte nötig);
+3. trägt die Werkzeugordner in die Benutzer-PATH ein (abschaltbar mit `-NoPersistPath`);
+4. startet `node scripts/install.mjs`: `npm install`, `config/variables.typ` erzeugen,
+   `Bewerbungsdosier/main.pdf` kompilieren.
+
+Optionen: `-WithBun` installiert zusätzlich Bun (optional, wird für dieses Repository nicht
+gebraucht), `-ToolsDir <Ordner>` wählt ein anderes Zielverzeichnis. Bun, pnpm und Docker sind
+optionale Zusatzwerkzeuge; Node.js, npm und Typst werden automatisch installiert.
+
+### Wenn die Werkzeuge schon vorhanden sind
+
+Dann genügt:
 
 ~~~powershell
 node scripts/install.mjs
@@ -25,10 +49,18 @@ node scripts/install.mjs
 
 Das Skript prüft die Werkzeuge (siehe Abschnitt 3), installiert `nodemailer`, erzeugt
 `config/variables.typ` und kompiliert das Demo-Dossier `Bewerbungsdosier/main.pdf`. Fehlen Node.js
-oder Typst, bricht es mit den Installationshinweisen ab. Mit einem Codex/Claude-Code/DSH-Agenten
-kannst du direkt sagen: „Lies AGENTS.md und installiere das Projekt mit `node scripts/install.mjs`.“
+oder Typst, bricht es mit einem Hinweis auf `install.ps1` (Windows) bzw. `docs/SETUP.md` ab.
+Mit einem Codex/Claude-Code/DSH-Agenten kannst du direkt sagen: „Lies AGENTS.md und installiere das
+Projekt.“ Auf Windows führt der Agent `install.ps1` aus, das die fehlenden Werkzeuge selbst
+installiert.
 
-## 2. Werkzeuge installieren
+### macOS und Linux
+
+Node.js und Typst zuerst wie in Abschnitt 2 beschrieben installieren, danach
+`node scripts/install.mjs` ausführen. Ein automatischer Bootstrap für macOS/Linux ist derzeit
+nicht enthalten.
+
+## 2. Werkzeuge installieren (manuell / macOS und Linux)
 
 ### Node.js (Pflicht, mindestens Version 20)
 
@@ -103,8 +135,8 @@ node scripts/check-tools.mjs
 ~~~
 
 Das Skript prüft Node.js, Typst, npm, Git, Docker/Compose, `nodemailer`, `.env`, die
-RAV-Beispieldatei und die Typst-Vorlagen. Es verändert nichts. Für die Komplettinstallation
-genügt `node scripts/install.mjs` (siehe Abschnitt 1). Ein maschinenlesbarer Bericht für
+RAV-Beispieldatei und die Typst-Vorlagen. Es verändert nichts. Auf Windows installiert
+`install.ps1` fehlende Pflichtwerkzeuge automatisch; danach genügt `node scripts/install.mjs`. Ein maschinenlesbarer Bericht für
 Agenten:
 
 ~~~powershell
@@ -208,6 +240,9 @@ Siehe [`CHATGPT.md`](CHATGPT.md). Kurz:
    in ChatGPT unter **Plugins → + → Plugin-Archiv hochladen** importieren.
 2. Das Repository ist unter <https://github.com/LangLi7/bewerbungs-toolkit> veröffentlicht. Als Marketplace hinzufügen
    (ChatGPT Desktop/Codex) mit `codex plugin marketplace add LangLi7/bewerbungs-toolkit`.
+3. Codex kann das Projekt unter Windows auch direkt installieren lassen:
+   `powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1` installiert fehlende
+   Werkzeuge (Node.js, Typst) automatisch und richtet danach alles ein.
 
 ## 9. Fehlerbehebung
 

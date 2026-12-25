@@ -52,6 +52,7 @@ if (!report.ok) {
     if (check.hint) console.error('  ' + check.hint);
   }
   console.error('\nInstall the missing tools first. Full instructions: docs/SETUP.md');
+  if (isWindows) console.error('Windows: run powershell -NoProfile -ExecutionPolicy Bypass -File install.ps1 to install Node.js and Typst automatically.');
   console.error('Then run: node scripts/install.mjs');
   process.exit(1);
 }

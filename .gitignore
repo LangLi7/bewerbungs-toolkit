@@ -42,3 +42,6 @@ flue-bewerbung-assistant/.env
 flue-bewerbung-assistant/data/
 flue-bewerbung-assistant/node_modules/
 !flue-bewerbung-assistant/.env.example
+
+# Portable tools downloaded by install.ps1 when ToolsDir points into the repository
+/.tools/

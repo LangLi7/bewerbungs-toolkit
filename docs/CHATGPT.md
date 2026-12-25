@@ -74,13 +74,16 @@ als `reference/setup.md` bei.
 Codex CLI/IDE und andere Agenten mit Terminalzugriff können das Repository auf Zuruf einrichten:
 
 > Öffne https://github.com/LangLi7/bewerbungs-toolkit, lies AGENTS.md und installiere das Projekt
-> mit `node scripts/install.mjs`. Installiere fehlende Werkzeuge laut docs/SETUP.md und prüfe das
-> Ergebnis mit `node scripts/check-tools.mjs`.
+> unter Windows mit `powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1`.
+> Der Bootstrap installiert fehlende Werkzeuge (Node.js, Typst) automatisch und prüft das Ergebnis
+> mit `node scripts/check-tools.mjs`.
 
-Der Agent klont das Repository, liest die Anleitung, prüft die Werkzeuge und führt das Setup aus.
-Fehlende Systemwerkzeuge (Node.js, Typst) kann er nur installieren, wenn er Terminal- und
-Systemzugriff hat und die Installation ausdrücklich beauftragt wurde. ChatGPT Web mit Skill/Plugin
-hat diesen Zugriff nicht.
+Der Agent klont das Repository, liest die Anleitung und führt den Windows-Bootstrap aus. Der
+Bootstrap installiert fehlende Werkzeuge (Node.js LTS mit npm und Typst) selbstständig portabel nach
+`%LOCALAPPDATA%\BewerbungsToolkit\tools`, prüft die Prüfsummen und richtet danach das Projekt ein.
+Er braucht dafür Terminalzugriff und den ausdrücklichen Installationsauftrag. ChatGPT Web mit
+Skill/Plugin hat diesen Zugriff nicht. macOS/Linux: Werkzeuge nach docs/SETUP.md installieren,
+dann `node scripts/install.mjs`.
 
 ## In Codex und im ChatGPT-Desktop
 

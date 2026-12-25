@@ -67,14 +67,17 @@ Wenn der Nutzer ausdrücklich sagt, du sollst dieses Repository installieren, un
 und Dateizugriff:
 
 1. Repository klonen/öffnen und `AGENTS.md` sowie `docs/SETUP.md` lesen.
-2. `node scripts/check-tools.mjs` ausführen.
-3. Fehlende Pflichtwerkzeuge (Node.js >= 20, Typst >= 0.14) nach `docs/SETUP.md` installieren –
-   mit dem ausdrücklichen Installationsauftrag des Nutzers als Erlaubnis für die nötigen
-   Systemänderungen. Keine Zugangsdaten oder persönlichen Daten anfordern oder ausgeben.
-4. `node scripts/install.mjs` ausführen. Das installiert `nodemailer`, baut `config/variables.typ`
-   und kompiliert `Bewerbungsdosier/main.pdf`; anschließend `node scripts/check-tools.mjs` prüfen.
-5. Fehlende optionale Punkte (`.env`, `recherche/rav_entries.json`) nur nennen, nicht ungefragt mit
-   Geheimnissen füllen.
+2. **Windows:** `powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1` ausführen.
+   Der Bootstrap verwendet vorhandene Werkzeuge oder installiert fehlende portable Node.js LTS
+   (mit npm) und Typst (mit SHA-256-Prüfung) nach `%LOCALAPPDATA%\BewerbungsToolkit\tools`,
+   trägt sie in die Benutzer-PATH ein und richtet danach das Projekt ein. Keine Administratorrechte
+   nötig. `-WithBun` installiert optional auch Bun.
+3. **macOS/Linux:** Node.js 20+ und Typst 0.14+ nach `docs/SETUP.md` installieren, danach
+   `node scripts/install.mjs` ausführen.
+4. Anschließend `node scripts/check-tools.mjs` prüfen. Fehlende optionale Punkte (`.env`,
+   `recherche/rav_entries.json`) nur nennen, nicht ungefragt mit Geheimnissen füllen.
+5. Ein ausdrücklicher Installationsauftrag erlaubt die nötigen Systemänderungen; Zugangsdaten und
+   persönliche Daten trotzdem weder anfordern noch ausgeben.
 6. Ohne Terminal (z. B. ChatGPT Web mit Skill/Plugin): klar sagen, dass du nichts installieren
    kannst, und die Schritte aus `docs/SETUP.md` nennen.
 
@@ -111,8 +114,9 @@ node recherche/rav_server_ctl.mjs status
 
 ## 6. Abhängigkeiten
 
-- Node.js (getestet mit v24; mindestens v20 empfohlen)
-- Typst 0.14.x, Paket `@preview/muchpdf` (wird beim ersten Kompilieren geladen)
+- Node.js (mindestens v20; getestet mit v24 und v26 LTS)
+- Typst 0.14 oder neuer (getestet mit 0.14.2 und 0.15.1), Paket `@preview/muchpdf` (wird beim ersten
+  Kompilieren geladen)
 - `npm install` im Projektroot für `nodemailer`
-- Optional: Git, Docker (RAV-Server-Container), PowerShell (Windows-Aufgabenplanung)
+- Optional: Git, Bun/pnpm, Docker (RAV-Server-Container), PowerShell (Windows-Aufgabenplanung)
 

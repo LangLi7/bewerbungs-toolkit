@@ -44,7 +44,7 @@ function add(id, label, required, ok, detail, hint) {
 const nodeVersion = process.versions.node;
 const nodeMajor = Number(nodeVersion.split('.')[0]);
 add('node', 'Node.js >= 20', true, nodeMajor >= 20, 'v' + nodeVersion,
-  'Install Node.js 20 or newer from https://nodejs.org/ and reopen the terminal.');
+  'Windows: run powershell -NoProfile -ExecutionPolicy Bypass -File install.ps1 (installs Node.js and Typst automatically). Otherwise install Node.js 20+ from https://nodejs.org/ and reopen the terminal.');
 
 // Required: Typst >= 0.14
 const typst = firstVersion(['typst']);
@@ -56,7 +56,7 @@ if (typst) {
 const typstOk = Boolean(typstVersion && (typstVersion[0] > 0 || (typstVersion[0] === 0 && typstVersion[1] >= 14)));
 add('typst', 'Typst >= 0.14', true, typstOk,
   typst ? typst.text : 'not found',
-  'Windows: winget install --id Typst.Typst -e (or download from https://github.com/typst/typst/releases). macOS: brew install typst. Then reopen the terminal and run: typst --version');
+  'Windows: run powershell -NoProfile -ExecutionPolicy Bypass -File install.ps1 (installs Node.js and Typst automatically). Or winget install --id Typst.Typst -e / download from https://github.com/typst/typst/releases. macOS: brew install typst.');
 
 // Optional: npm (needed for the Gmail sending helper)
 const npm = firstVersion(['npm', 'npm.cmd']);

@@ -15,25 +15,46 @@ Werkzeuge für eine individuelle Bewerbung (z. B. Praktikum oder Lehrstelle) in 
 Alle mitgelieferten Beispiele sind **fiktiv** (Max Muster, Beispielfirma AG, Musterhausen). Es sind
 keine echten Bewerbungsdaten, Fotos, Zeugnisse, Zugangsdaten oder Postfächer enthalten.
 
-## Schnellinstallation (auch per AI-Agent)
+## Schnellinstallation (Windows, automatisch)
 
-Ein Befehl prüft die Werkzeuge, installiert `nodemailer`, erzeugt `config/variables.typ` und
-kompiliert das fiktive Demo-Dossier:
+Der Windows-Bootstrap installiert fehlende Werkzeuge selbst und richtet danach das Projekt ein:
 
 ~~~powershell
 git clone https://github.com/LangLi7/bewerbungs-toolkit.git
 cd bewerbungs-toolkit
-node scripts/install.mjs
+powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1
 ~~~
 
-Voraussetzung sind Node.js 20+, npm und Typst 0.14+. Fehlen sie, nennt das Skript die nötigen
-Schritte; die vollständige Anleitung steht in [`docs/SETUP.md`](docs/SETUP.md).
+Alternativ `install.cmd` doppelklicken. Der Bootstrap:
+
+- prüft Node.js und Typst und verwendet vorhandene Installationen;
+- lädt bei Bedarf portables **Node.js LTS (mit npm)** und **Typst** von den offiziellen
+  Release-Seiten, prüft die SHA-256-Prüfsummen und legt sie unter
+  `%LOCALAPPDATA%\BewerbungsToolkit\tools` ab (ohne Administratorrechte);
+- trägt die neuen Werkzeugordner in die Benutzer-PATH ein;
+- führt danach `scripts/install.mjs` aus: `npm install`, `config/variables.typ`, Demo-PDF.
+
+Optionen:
+
+~~~powershell
+# Optional auch Bun installieren (wird für dieses Repository nicht benötigt):
+powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1 -WithBun
+# Werkzeuge woanders ablegen:
+powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1 -ToolsDir C:\Tools\bewerbungs-toolkit
+# PATH nicht dauerhaft ändern:
+powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1 -NoPersistPath
+~~~
+
+**Bun und pnpm sind für dieses Repository nicht nötig**; Docker wird nicht automatisch installiert
+(optional für den RAV-Server). macOS/Linux: Node.js und Typst nach
+[`docs/SETUP.md`](docs/SETUP.md) installieren, danach `node scripts/install.mjs`.
 
 Mit einem Agenten, der Dateien und ein Terminal bedienen darf (OpenAI Codex CLI/IDE, ChatGPT Codex,
 Claude Code, DeepSeek Harness, Cursor), kann man z. B. schreiben:
 
-> Öffne https://github.com/LangLi7/bewerbungs-toolkit, lies AGENTS.md und installiere und teste das
-> Projekt mit `node scripts/install.mjs`. Installiere fehlende Werkzeuge laut docs/SETUP.md.
+> Öffne https://github.com/LangLi7/bewerbungs-toolkit, lies AGENTS.md und installiere das Projekt
+> unter Windows mit `powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1`.
+> Der Bootstrap installiert fehlende Werkzeuge (Node.js, Typst) automatisch und prüft das Ergebnis.
 
 Das funktioniert nur, wenn der Agent ein Terminal ausführen darf. **ChatGPT im Browser mit einem
 reinen Skill-/Plugin-Chat kann nichts auf deinem Rechner installieren**; dort werden nur Texte
@@ -41,10 +62,11 @@ erzeugt. Die Details stehen in [`docs/CHATGPT.md`](docs/CHATGPT.md).
 
 ## Voraussetzungen und Werkzeugcheck
 
-- Node.js (getestet mit v24; mindestens v20 empfohlen)
-- npm (für `nodemailer`)
-- Typst 0.14.x; das Paket `@preview/muchpdf` wird beim ersten Kompilieren geladen
-- Optional: Git, Docker (RAV-Server), PowerShell (Windows-Aufgabenplanung)
+- Node.js (mindestens v20; getestet mit v24 und v26 LTS)
+- npm (bei Node.js enthalten; für `nodemailer`)
+- Typst 0.14 oder neuer (getestet mit 0.14.2 und 0.15.1); das Paket `@preview/muchpdf` wird beim
+  ersten Kompilieren geladen
+- Optional: Git, Bun/pnpm, Docker (RAV-Server), PowerShell (Windows-Aufgabenplanung)
 
 Prüfen, was bereits installiert ist:
 
