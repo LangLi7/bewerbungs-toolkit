@@ -35,7 +35,7 @@ die ausführbaren Skripte.
 **Der wichtigste Hebel:** Ein fehlender Unternehmensbezug ist ein häufiges Ausschlusskriterium.
 Deshalb steht die **Firmen- und Stellenrecherche vor dem Schreiben** — nicht danach.
 
-**Werkzeugcheck:** Wenn der Nutzer fragt, ob Node.js, npm, Typst, Git oder Docker installiert sind, oder wenn ein Skript an einem fehlenden Werkzeug scheitert: Lies `reference/setup.md`. Hat dein Harness ein Terminal, führe im Projektroot `node scripts/check-tools.mjs` aus und erkläre die Ausgabe. Ohne Terminal gib die passenden Befehle aus `reference/setup.md` weiter und sage klar, dass du sie nicht selbst ausführen kannst.
+**Werkzeugcheck und Installation:** Wenn der Nutzer fragt, ob Node.js, npm, Typst, Git oder Docker installiert sind, wenn ein Skript an einem fehlenden Werkzeug scheitert oder wenn er das Repository installieren lassen will: Lies `reference/setup.md`. Hat dein Harness ein Terminal, führe im Projektroot zuerst `node scripts/check-tools.mjs` aus. Zum Einrichten genügt `node scripts/install.mjs` (prüft die Werkzeuge, installiert `nodemailer`, baut die Typst-Variablen und kompiliert das Demo-Dossier). Erkläre die Ausgabe. Ohne Terminal gib die passenden Befehle aus `reference/setup.md` weiter und sage klar, dass du sie nicht selbst ausführen kannst.
 
 ---
 

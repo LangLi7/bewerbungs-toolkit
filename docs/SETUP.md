@@ -17,6 +17,17 @@ cd bewerbungs-toolkit
 
 Option B: ein ZIP/Archiv des Repositories entpacken und den Ordner öffnen.
 
+Sind Node.js, npm und Typst bereits installiert, genügt danach ein Befehl:
+
+~~~powershell
+node scripts/install.mjs
+~~~
+
+Das Skript prüft die Werkzeuge (siehe Abschnitt 3), installiert `nodemailer`, erzeugt
+`config/variables.typ` und kompiliert das Demo-Dossier `Bewerbungsdosier/main.pdf`. Fehlen Node.js
+oder Typst, bricht es mit den Installationshinweisen ab. Mit einem Codex/Claude-Code/DSH-Agenten
+kannst du direkt sagen: „Lies AGENTS.md und installiere das Projekt mit `node scripts/install.mjs`.“
+
 ## 2. Werkzeuge installieren
 
 ### Node.js (Pflicht, mindestens Version 20)
@@ -92,7 +103,8 @@ node scripts/check-tools.mjs
 ~~~
 
 Das Skript prüft Node.js, Typst, npm, Git, Docker/Compose, `nodemailer`, `.env`, die
-RAV-Beispieldatei und die Typst-Vorlagen. Es verändert nichts. Ein maschinenlesbarer Bericht für
+RAV-Beispieldatei und die Typst-Vorlagen. Es verändert nichts. Für die Komplettinstallation
+genügt `node scripts/install.mjs` (siehe Abschnitt 1). Ein maschinenlesbarer Bericht für
 Agenten:
 
 ~~~powershell

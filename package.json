@@ -7,7 +7,9 @@
     "draft": "node scripts/send-application.mjs",
     "rav": "node recherche/rav_server_ctl.mjs start",
     "ravStatus": "node recherche/rav_server_ctl.mjs status",
-    "build:packages": "node scripts/build-agent-packages.mjs"
+    "build:packages": "node scripts/build-agent-packages.mjs",
+    "setup": "node scripts/install.mjs",
+    "check": "node scripts/check-tools.mjs"
   },
   "dependencies": {
     "nodemailer": "^10.6.10"

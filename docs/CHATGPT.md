@@ -69,6 +69,19 @@ Im Chat mit dem Plugin kann ChatGPT den Befehl nicht selbst ausführen: Es erkl�
 „Prüfe meine Werkzeuge mit `node scripts/check-tools.mjs`“. Im Plugin-Paket liegt die Anleitung
 als `reference/setup.md` bei.
 
+## Installation durch Codex (Beispiel)
+
+Codex CLI/IDE und andere Agenten mit Terminalzugriff können das Repository auf Zuruf einrichten:
+
+> Öffne https://github.com/LangLi7/bewerbungs-toolkit, lies AGENTS.md und installiere das Projekt
+> mit `node scripts/install.mjs`. Installiere fehlende Werkzeuge laut docs/SETUP.md und prüfe das
+> Ergebnis mit `node scripts/check-tools.mjs`.
+
+Der Agent klont das Repository, liest die Anleitung, prüft die Werkzeuge und führt das Setup aus.
+Fehlende Systemwerkzeuge (Node.js, Typst) kann er nur installieren, wenn er Terminal- und
+Systemzugriff hat und die Installation ausdrücklich beauftragt wurde. ChatGPT Web mit Skill/Plugin
+hat diesen Zugriff nicht.
+
 ## In Codex und im ChatGPT-Desktop
 
 - **Codex CLI/IDE** erkennt Repository-Skills unter `.agents/skills/` automatisch. Die Skill heisst

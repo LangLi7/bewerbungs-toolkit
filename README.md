@@ -15,6 +15,30 @@ Werkzeuge für eine individuelle Bewerbung (z. B. Praktikum oder Lehrstelle) in 
 Alle mitgelieferten Beispiele sind **fiktiv** (Max Muster, Beispielfirma AG, Musterhausen). Es sind
 keine echten Bewerbungsdaten, Fotos, Zeugnisse, Zugangsdaten oder Postfächer enthalten.
 
+## Schnellinstallation (auch per AI-Agent)
+
+Ein Befehl prüft die Werkzeuge, installiert `nodemailer`, erzeugt `config/variables.typ` und
+kompiliert das fiktive Demo-Dossier:
+
+~~~powershell
+git clone https://github.com/LangLi7/bewerbungs-toolkit.git
+cd bewerbungs-toolkit
+node scripts/install.mjs
+~~~
+
+Voraussetzung sind Node.js 20+, npm und Typst 0.14+. Fehlen sie, nennt das Skript die nötigen
+Schritte; die vollständige Anleitung steht in [`docs/SETUP.md`](docs/SETUP.md).
+
+Mit einem Agenten, der Dateien und ein Terminal bedienen darf (OpenAI Codex CLI/IDE, ChatGPT Codex,
+Claude Code, DeepSeek Harness, Cursor), kann man z. B. schreiben:
+
+> Öffne https://github.com/LangLi7/bewerbungs-toolkit, lies AGENTS.md und installiere und teste das
+> Projekt mit `node scripts/install.mjs`. Installiere fehlende Werkzeuge laut docs/SETUP.md.
+
+Das funktioniert nur, wenn der Agent ein Terminal ausführen darf. **ChatGPT im Browser mit einem
+reinen Skill-/Plugin-Chat kann nichts auf deinem Rechner installieren**; dort werden nur Texte
+erzeugt. Die Details stehen in [`docs/CHATGPT.md`](docs/CHATGPT.md).
+
 ## Voraussetzungen und Werkzeugcheck
 
 - Node.js (getestet mit v24; mindestens v20 empfohlen)

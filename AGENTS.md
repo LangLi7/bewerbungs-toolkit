@@ -61,6 +61,23 @@ Werkzeuge für eine individuelle Bewerbung als IT-Praktikant (80 %) in der Schwe
 7. **Nach Freigabe senden:** `approve <id>` und `send <id>` (aktualisiert RAV-Liste und Server).
 8. **RAV:** Falls nötig `recherche/rav_console_script.js` auf arbeit.swiss ausführen.
 
+## 4a. Installationsauftrag (z. B. „installiere das Repository“)
+
+Wenn der Nutzer ausdrücklich sagt, du sollst dieses Repository installieren, und du hast Terminal-
+und Dateizugriff:
+
+1. Repository klonen/öffnen und `AGENTS.md` sowie `docs/SETUP.md` lesen.
+2. `node scripts/check-tools.mjs` ausführen.
+3. Fehlende Pflichtwerkzeuge (Node.js >= 20, Typst >= 0.14) nach `docs/SETUP.md` installieren –
+   mit dem ausdrücklichen Installationsauftrag des Nutzers als Erlaubnis für die nötigen
+   Systemänderungen. Keine Zugangsdaten oder persönlichen Daten anfordern oder ausgeben.
+4. `node scripts/install.mjs` ausführen. Das installiert `nodemailer`, baut `config/variables.typ`
+   und kompiliert `Bewerbungsdosier/main.pdf`; anschließend `node scripts/check-tools.mjs` prüfen.
+5. Fehlende optionale Punkte (`.env`, `recherche/rav_entries.json`) nur nennen, nicht ungefragt mit
+   Geheimnissen füllen.
+6. Ohne Terminal (z. B. ChatGPT Web mit Skill/Plugin): klar sagen, dass du nichts installieren
+   kannst, und die Schritte aus `docs/SETUP.md` nennen.
+
 ## 5. Häufige Befehle
 
 ~~~powershell
