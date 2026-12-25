@@ -10,7 +10,7 @@ Enthält die Skill `bewerbung-assistant` für individuelle Bewerbungen in der Sc
 
 - ChatGPT: Plugin über **Plugins → Add → Plugin-Archiv hochladen** (bzw. **Add ZIP file**) installieren
   oder die Skill separat unter **Skills → Add → Upload from your computer** hochladen.
-- Codex: `codex plugin marketplace add <repository>` nach dem Push, oder die Skill unter
+- Codex: `codex plugin marketplace add LangLi7/bewerbungs-toolkit`, oder die Skill unter
   `.agents/skills/bewerbung-assistant/` wird im Repository automatisch erkannt.
 - Alternative: `release/bewerbungs-toolkit-plugin.zip` hochladen; Details stehen in
   `docs/CHATGPT.md` des Repositories.

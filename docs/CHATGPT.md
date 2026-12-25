@@ -75,30 +75,28 @@ als `reference/setup.md` bei.
   `bewerbung-assistant` und wird in Codex mit `$bewerbung-assistant` (oder `/skills`) aufgerufen.
 - **Claude Code** findet die Kopie unter `.claude/skills/` automatisch.
 - Das Repository enthält eine Repo-Marketplace-Datei unter `.agents/plugins/marketplace.json`.
-  Nach einem GitHub-Push kann Codex sie mit
-  `codex plugin marketplace add <owner>/<repo>` hinzufügen; im ChatGPT-Desktop kann dieselbe
-  Marketplace-Quelle über **Marketplace hinzufügen** verwendet werden, sofern die Oberfläche diesen
-  Weg anbietet.
+  Codex kann die veröffentlichte Quelle mit
+  `codex plugin marketplace add LangLi7/bewerbungs-toolkit` hinzufügen; im ChatGPT-Desktop kann
+  dieselbe Marketplace-Quelle über **Marketplace hinzufügen** verwendet werden, sofern die
+  Oberfläche diesen Weg anbietet.
 - Voraussetzung für die automatische Erkennung ist, dass der Agent im Repository (oder einem
   Unterordner) gestartet wurde.
 
-## In GitHub veröffentlichen
+## In GitHub
 
-Der Ordner `github-export/` ist so vorbereitet, dass er als Repository-Root funktioniert:
+Das Repository ist öffentlich unter <https://github.com/LangLi7/bewerbungs-toolkit> veröffentlicht. Neue Änderungen werden mit
+normalem Git-Ablauf hochgeladen:
 
 ~~~powershell
-cd github-export
-git init -b main
 git add .
-git commit -m "Initial commit: Bewerbungs-Toolkit"
-# Repository auf GitHub anlegen, dann:
-git remote add origin https://github.com/<owner>/<repo>.git
-git push -u origin main
+git commit -m "Beschreibung der Änderung"
+git push
 ~~~
 
-Danach gibt es drei Verbreitungswege:
+Verbreitungswege:
 
-1. **Repo-Marketplace (GitHub):** Das Repository ist die Quelle für Codex/ChatGPT-Desktop.
+1. **Repo-Marketplace (GitHub):** Das Repository ist die Quelle für Codex/ChatGPT-Desktop
+   (`codex plugin marketplace add LangLi7/bewerbungs-toolkit`).
 2. **Persönliches Plugin-ZIP:** `release/bewerbungs-toolkit-plugin.zip` weitergeben oder selbst
    importieren. Empfänger importieren eine Kopie; automatische Updates gibt es nicht.
 3. **Öffentliches Plugin-Verzeichnis:** Einreichung über die OpenAI-Developer-Seite. Das ist ein

@@ -8,15 +8,14 @@ genauso.
 
 ## 1. Repository bereitstellen
 
-Option A: von GitHub klonen (sobald das Repository veröffentlicht ist):
+Option A: von GitHub klonen:
 
 ~~~powershell
-git clone https://github.com/<owner>/<repo>.git
-cd <repo>
+git clone https://github.com/LangLi7/bewerbungs-toolkit.git
+cd bewerbungs-toolkit
 ~~~
 
-Option B: den fertigen Exportordner `github-export/` lokal öffnen oder in ein eigenes
-Git-Repository kopieren.
+Option B: ein ZIP/Archiv des Repositories entpacken und den Ordner öffnen.
 
 ## 2. Werkzeuge installieren
 
@@ -195,8 +194,8 @@ Siehe [`CHATGPT.md`](CHATGPT.md). Kurz:
 
 1. Plugin-ZIP [`../release/bewerbungs-toolkit-plugin.zip`](../release/bewerbungs-toolkit-plugin.zip)
    in ChatGPT unter **Plugins → + → Plugin-Archiv hochladen** importieren.
-2. Nach dem GitHub-Push das Repository als Marketplace hinzufügen (ChatGPT Desktop/Codex) oder
-   `codex plugin marketplace add <owner>/<repo>` verwenden.
+2. Das Repository ist unter <https://github.com/LangLi7/bewerbungs-toolkit> veröffentlicht. Als Marketplace hinzufügen
+   (ChatGPT Desktop/Codex) mit `codex plugin marketplace add LangLi7/bewerbungs-toolkit`.
 
 ## 9. Fehlerbehebung
 

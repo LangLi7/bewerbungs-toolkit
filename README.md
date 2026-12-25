@@ -1,5 +1,7 @@
 # Bewerbungs-Toolkit: Typst-Dossier, RAV-Hilfe und E-Mail-Entwürfe
 
+Öffentliches Repository: <https://github.com/LangLi7/bewerbungs-toolkit>
+
 Werkzeuge für eine individuelle Bewerbung (z. B. Praktikum oder Lehrstelle) in der Schweiz:
 
 - **Typst-Bewerbungsdossier** aus JSON-Daten: Deckblatt, Anschreiben, Lebenslauf und PDF-Anhänge.
